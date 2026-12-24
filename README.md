@@ -19,4 +19,9 @@ I'm Bai-Salieu, a student and aspiring software developer from The Gambia.
 ## Current Focus
 Learning, practising and building consistently.
 
+## Projects
+- **Personal Portfolio Website** (`index.html`, `styles.css`, `script.js`) — A responsive HTML/CSS/JavaScript portfolio with dark/light mode, project category filters, scroll reveal animations, and a demo contact form.
+  - Open `index.html` in your browser to view it.
+  - Replace the placeholder email and GitHub URL inside `index.html` before publishing (for example on GitHub Pages).
+
 **One step at a time.**
